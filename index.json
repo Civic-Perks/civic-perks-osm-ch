@@ -1,0 +1,143 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "CH",
+  "name": "Switzerland"
+ },
+ "at": "2026-12-05T09:40:39Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 202210,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 11945,
+   "bytes": 899739
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 11836,
+   "bytes": 899745
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 12021,
+   "bytes": 899784
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 11924,
+   "bytes": 899743
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 11938,
+   "bytes": 899784
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 11975,
+   "bytes": 899774
+  },
+  {
+   "file": "places/part-0007.json",
+   "count": 12041,
+   "bytes": 899739
+  },
+  {
+   "file": "places/part-0008.json",
+   "count": 12013,
+   "bytes": 899734
+  },
+  {
+   "file": "places/part-0009.json",
+   "count": 12029,
+   "bytes": 899777
+  },
+  {
+   "file": "places/part-0010.json",
+   "count": 12007,
+   "bytes": 899776
+  },
+  {
+   "file": "places/part-0011.json",
+   "count": 11806,
+   "bytes": 899796
+  },
+  {
+   "file": "places/part-0012.json",
+   "count": 11848,
+   "bytes": 899755
+  },
+  {
+   "file": "places/part-0013.json",
+   "count": 12062,
+   "bytes": 899738
+  },
+  {
+   "file": "places/part-0014.json",
+   "count": 11895,
+   "bytes": 899741
+  },
+  {
+   "file": "places/part-0015.json",
+   "count": 11955,
+   "bytes": 899742
+  },
+  {
+   "file": "places/part-0016.json",
+   "count": 11926,
+   "bytes": 899757
+  },
+  {
+   "file": "places/part-0017.json",
+   "count": 10989,
+   "bytes": 837537
+  }
+ ],
+ "bytes": 15233661,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 75984,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 13112,
+    "bytes": 899787
+   },
+   {
+    "file": "cities/part-0002.json",
+    "count": 13169,
+    "bytes": 899765
+   },
+   {
+    "file": "cities/part-0003.json",
+    "count": 13149,
+    "bytes": 899755
+   },
+   {
+    "file": "cities/part-0004.json",
+    "count": 13259,
+    "bytes": 899786
+   },
+   {
+    "file": "cities/part-0005.json",
+    "count": 13189,
+    "bytes": 899779
+   },
+   {
+    "file": "cities/part-0006.json",
+    "count": 10106,
+    "bytes": 677200
+   }
+  ],
+  "bytes": 5176072,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-ch",
+ "repositoryOf": 1,
+ "repositoryIndex": 1
+}
